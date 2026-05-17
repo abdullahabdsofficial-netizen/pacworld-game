@@ -1,0 +1,6 @@
+{
+  "name": "PACWORLD",
+  "description": "A futuristic neon cyber-maze arcade game where you control a glowing energy core navigating through digital mazes while evading Cyber Hunters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
